@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model checkpoints (track only the small README in models/)
+models/*.pt
+models/*.pth
+models/*.bin
+models/*.safetensors
+!models/README.md
+
+# Raw dataset cache (downloaded from HuggingFace)
+data/comi_lingua/
+data/raw/
+data/cache/
+
+# Logs and runtime artefacts
+results/*.log
+results/logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Environment files
+.env
+.env.local
+
+# Coverage / testing
+.coverage
+.pytest_cache/
+htmlcov/
+
+# HuggingFace cache (when set to a local path)
+.cache/

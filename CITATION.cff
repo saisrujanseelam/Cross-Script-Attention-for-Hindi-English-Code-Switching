@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or build on this work, please cite it as below."
+title: "Morphologically-Aware Adapters for Hindi-English Code-Switched POS Tagging"
+authors:
+  - family-names: "Seelam"
+    given-names: "Sai Srujan"
+date-released: 2024-12-01
+version: "1.0.0"
+url: "https://github.com/saisrujanseelam/Cross-Script-Attention-for-Hindi-English-Code-Switching"
+abstract: >
+  A parameter-efficient approach to part-of-speech tagging on Hindi-English
+  code-switched text. Frozen HingRoBERTa encoder is augmented with bottleneck
+  adapter layers and explicit morphological feature embeddings (gender, number,
+  case) extracted via Stanza (Hindi) and spaCy (English). The full model trains
+  only 0.08% of total parameters and reaches 94.21% accuracy on the COMI-LINGUA
+  benchmark, an 8.21 absolute point gain over a frozen-encoder baseline.
+keywords:
+  - code-switching
+  - hindi-english
+  - part-of-speech-tagging
+  - parameter-efficient-fine-tuning
+  - adapters
+  - morphology
+  - nlp
+license: MIT
