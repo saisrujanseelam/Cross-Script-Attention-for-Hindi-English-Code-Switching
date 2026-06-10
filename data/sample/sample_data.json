@@ -1,0 +1,12 @@
+[
+  {
+    "text": "main khana khaunga because I am bhookha",
+    "tokens": ["main", "khana", "khaunga", "because", "I", "am", "bhookha"],
+    "pos_tags": ["PRON", "NOUN", "VERB", "CONJ", "PRON", "VERB", "ADJ"]
+  },
+  {
+    "text": "She is going to the market kyunki vegetables khatam ho gaye",
+    "tokens": ["She", "is", "going", "to", "the", "market", "kyunki", "vegetables", "khatam", "ho", "gaye"],
+    "pos_tags": ["PRON", "VERB", "VERB", "ADP", "DET", "NOUN", "CONJ", "NOUN", "ADJ", "VERB", "VERB"]
+  }
+]
